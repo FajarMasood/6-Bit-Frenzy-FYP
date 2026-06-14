@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Audio
+  - PuzzleButton
+  - ScoreText
+  - Playership
+  - PlayerLaser
+  - Enemyship
+  - EnemyLaser
+  - Ground
+  - cup
+  - Spike
+  - cherries
+  - Saw
+  - CheckPoint
+  - AI
+  - CarPlayer
+  - FinishLine
+  - audiogame1
+  - audiogame2
+  - audiogame3
+  - audiogame4
+  - audiogame5
+  - audiogame6
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
